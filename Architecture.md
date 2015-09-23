@@ -2,15 +2,17 @@
 
 ## Agent
 
-Always a thread, managed by AgentManager and connected to other Agents via Dispatcher.
+Agents are essentially [Actors](https://en.wikipedia.org/wiki/Actor_model) (an easy to understand implementation of actors can be found [here](https://www.pykka.org/en/latest/)). It's always a thread, managed by AgentManager and can communicate with other Agents via the Dispatcher.
 
 ## Dispatcher
 
-TODO
+Handles all messages between Agents. Makes sure messages get to their proper destination(s) and nowhere else.
 
 ## AgentManager
 
-TODO: Explain it's responsibilities.
+Starts, stops and keeps a record of agents.
+
+TODO: Explain it's responsibilities in better detail.
 
 
 # Module/Addon System
