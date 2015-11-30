@@ -39,4 +39,8 @@ TODO: Explain it's responsibilities in better detail.
 
 # Module/Addon System
 
-TODO: How does the globals in packages `__init__.py` files work?
+The module system is very simple at its current state. When homebrain starts, it looks for python modules in the agents folder. The __init__.py file is supposed to include two things.
+
+Firstly, it should import the file of the agent class so it can start it knows where it is.
+
+Secondly, it should define the agentclass and autostart variables. The agentclass variable should simply point to the class, and the autostart variable should be a bool that states if it should be started at startup or not. Technically, if you do not want to autostart the agent you do not have to define these variables, but I hope that you guys know the second rule in zen of python: "Explicit is better than implicit."
