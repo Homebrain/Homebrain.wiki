@@ -39,7 +39,7 @@ TODO: Explain it's responsibilities in better detail.
 
 # Module/Addon System
 
-The module system is very simple at its current state. When homebrain starts, it looks for python modules in the agents folder. The __init__.py file is supposed to include two things.
+The module system is very simple at its current state. When homebrain starts, it looks for python modules in the agents folder. The \_\_init\_\_.py file is supposed to include two things.
 
 Firstly, it should import the file of the agent class so it can start it knows where it is.
 
